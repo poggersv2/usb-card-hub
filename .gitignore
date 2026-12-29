@@ -1,0 +1,18 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+._*
+**/._*
+
+# KiCad temporary, lock, and backup files
+**/*.lck
+**/_autosave-*
+**/*-backups/
+**/*.bak
+**/*.kicad_prl
+**/*.kicad_sch-bak
+**/*.kicad_pcb-bak
+**/*.kicad_pro-bak
+
+# Stray plugin logs
+**/*.log
