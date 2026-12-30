@@ -7662,7 +7662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01a0a6bf-00aa-4d55-aaee-822d488c55e4")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR02"
 			(at 41.91 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7722,7 +7722,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR01")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -7740,7 +7740,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "087a3ad4-29f3-4ce3-ac53-472a4dc4dece")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR034"
 			(at 339.09 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7800,7 +7800,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR011")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -7817,7 +7817,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "094df052-2146-44fb-927a-36dba82f12d3")
-		(property "Reference" "D11"
+		(property "Reference" "D8"
 			(at 178.054 161.798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7901,7 +7901,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D11")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -7919,7 +7919,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09c0693b-8e17-40a7-941f-7fdbd47b57f4")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR07"
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7979,7 +7979,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR010")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -7997,7 +7997,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b9277e2-6358-47f1-ac77-3813c7aae2c4")
-		(property "Reference" "Y2"
+		(property "Reference" "Y1"
 			(at 217.17 189.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8089,7 +8089,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "Y2")
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -8107,7 +8107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cb5e0c5-ae7c-4c89-9cff-722f1bf05e26")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR018"
 			(at 227.33 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -8167,7 +8167,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR036")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -8184,7 +8184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e42a54f-ffae-4248-a5bc-bf17ee724ab3")
-		(property "Reference" "R11"
+		(property "Reference" "R8"
 			(at 159.512 54.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8248,7 +8248,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R11")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8266,7 +8266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10eb49b1-e232-47fa-9189-7a0b096cd013")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR038"
 			(at 375.92 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8326,7 +8326,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR018")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -8344,7 +8344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10fd1c71-7ff3-42b6-9f88-424b4d8adf40")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR03"
 			(at 43.18 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8404,7 +8404,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR05")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -8422,7 +8422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1496b159-8cef-4af5-9b03-32215989ff42")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR026"
 			(at 309.88 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8482,7 +8482,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR027")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -8499,7 +8499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "174d9a58-d43c-4d83-b077-ee75da41f526")
-		(property "Reference" "R4"
+		(property "Reference" "R15"
 			(at 353.06 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8561,7 +8561,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R4")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -8578,7 +8578,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "197598c8-39cb-491e-a516-1e64d0f07175")
-		(property "Reference" "D8"
+		(property "Reference" "D6"
 			(at 178.054 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8662,7 +8662,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D8")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -8679,7 +8679,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ded2369-cfd9-45cd-81b9-ea890a6d6ac6")
-		(property "Reference" "U2"
+		(property "Reference" "U1"
 			(at 78.74 115.316 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8758,7 +8758,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "U2")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8775,7 +8775,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22fe2b99-2a76-4a8d-a689-9f2a900f202a")
-		(property "Reference" "U7"
+		(property "Reference" "U8"
 			(at 356.87 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8854,7 +8854,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "U7")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -8872,7 +8872,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "276df9aa-e982-425b-aab5-5f88032aef8b")
-		(property "Reference" "C14"
+		(property "Reference" "C4"
 			(at 217.17 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8936,7 +8936,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C14")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8954,7 +8954,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27d38ce5-b4bb-424c-968c-85fd307b3918")
-		(property "Reference" "R12"
+		(property "Reference" "R5"
 			(at 157.48 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9029,7 +9029,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R12")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -9047,7 +9047,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a07eb64-9928-42ff-9349-f7aa5576a4b5")
-		(property "Reference" "C7"
+		(property "Reference" "C11"
 			(at 337.82 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9111,7 +9111,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C7")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -9128,7 +9128,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c28a8ac-b753-45d2-b800-7012c422f45e")
-		(property "Reference" "D12"
+		(property "Reference" "D3"
 			(at 142.748 173.228 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9214,7 +9214,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D12")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -9232,7 +9232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2cab8a08-32a2-4ed9-9058-c435252767d5")
-		(property "Reference" "D10"
+		(property "Reference" "D7"
 			(at 168.5925 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9316,7 +9316,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D10")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -9334,7 +9334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2cb386e6-f712-4e9c-98f2-c5f2d1e0abbe")
-		(property "Reference" "U8"
+		(property "Reference" "U2"
 			(at 186.69 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9414,7 +9414,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "U8")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -9432,7 +9432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31d1959c-793b-4f2d-8968-170f4f8460c8")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR029"
 			(at 317.5 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9492,7 +9492,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR015")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9509,7 +9509,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35c01120-4bb8-4bd9-a412-7318a3a927b0")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR023"
 			(at 259.08 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9569,7 +9569,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR030")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -9587,7 +9587,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "35c08ecb-f3ff-40a4-afc8-f6fa31247d6a")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR031"
 			(at 327.66 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -9647,7 +9647,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR033")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -9664,7 +9664,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "363af029-ef5a-4937-bc4e-a2c9bb8b9e98")
-		(property "Reference" "R8"
+		(property "Reference" "R4"
 			(at 60.96 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9726,7 +9726,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R8")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -9744,7 +9744,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36bdbdf0-1a60-4aaf-b2d7-e53038e6043a")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR012"
 			(at 149.86 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -9804,7 +9804,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR040")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9824,7 +9824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "377da882-cbff-4f06-97e6-bcdcee77a2e2")
-		(property "Reference" "J9"
+		(property "Reference" "J6"
 			(at 382.27 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9908,7 +9908,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J9")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -9926,7 +9926,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38988d21-eb0e-4dfd-ae5d-5d6f2774b134")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR036"
 			(at 370.84 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -9986,7 +9986,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR08")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -10083,7 +10083,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41e730f1-05ec-4098-8337-cbdad7ad6b44")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 41.91 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10190,7 +10190,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -10208,7 +10208,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42734cb0-cbe9-483c-87e9-b17ad4bf03b3")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR01"
 			(at 22.86 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -10268,7 +10268,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR026")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -10286,7 +10286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43e0f1e0-64bf-42e8-a255-dafc3461c106")
-		(property "Reference" "R16"
+		(property "Reference" "R13"
 			(at 261.62 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10350,7 +10350,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R16")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -10368,7 +10368,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46581391-ee26-4c67-afed-15309e917b08")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR032"
 			(at 334.01 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -10428,7 +10428,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR016")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -10446,7 +10446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46f5e1d5-af49-4d7c-816b-6b4afcaeaca6")
-		(property "Reference" "C5"
+		(property "Reference" "C9"
 			(at 321.31 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10510,7 +10510,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C5")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -10528,7 +10528,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47d406b7-d68a-441a-a500-c2c098199caf")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR028"
 			(at 317.5 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10588,7 +10588,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR014")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -10606,7 +10606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48c8a604-cca0-4e72-95e3-68280c200222")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR014"
 			(at 172.72 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -10666,7 +10666,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR038")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -10683,7 +10683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "526adad2-e12d-4e45-9ba1-9b173b2c02c2")
-		(property "Reference" "R7"
+		(property "Reference" "R3"
 			(at 60.96 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10745,7 +10745,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R7")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -10763,7 +10763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53271f0c-22de-4ecf-9394-143785b7d961")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR017"
 			(at 217.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -10823,7 +10823,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR024")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -10841,7 +10841,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "567daf05-b0a9-432a-9e14-a51bd6288e7e")
-		(property "Reference" "R15"
+		(property "Reference" "R12"
 			(at 251.46 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10905,7 +10905,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R15")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -10923,7 +10923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f9380d5-a0d0-4586-92c4-338a01e01deb")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR08"
 			(at 143.51 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -10983,7 +10983,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR03")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -11000,7 +11000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fb30198-27a6-4b20-9a86-eb59c92714c0")
-		(property "Reference" "R5"
+		(property "Reference" "R16"
 			(at 353.06 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11062,7 +11062,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R5")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11080,7 +11080,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a6a18d3-4d65-4839-94c5-cadafcce131f")
-		(property "Reference" "D7"
+		(property "Reference" "D5"
 			(at 168.5925 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11164,7 +11164,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D7")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -11183,7 +11183,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6bb9cbed-0fe9-466d-af5c-b5c5c9ced89e")
-		(property "Reference" "R18"
+		(property "Reference" "R6"
 			(at 160.02 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11256,7 +11256,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R18")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -11273,7 +11273,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75a64b34-e3aa-4d7e-85d8-75788f6c585e")
-		(property "Reference" "U4"
+		(property "Reference" "U5"
 			(at 332.74 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11352,7 +11352,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "U4")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -11371,7 +11371,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "790a9f8f-30ee-4bb5-9c44-894480e21604")
-		(property "Reference" "R17"
+		(property "Reference" "R9"
 			(at 177.8 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11444,7 +11444,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R17")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -11462,7 +11462,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79dd8297-9fea-4615-afb1-0783ca62d5e4")
-		(property "Reference" "C10"
+		(property "Reference" "C7"
 			(at 265.43 137.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11526,7 +11526,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -11544,7 +11544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "804dcef5-3abc-4b4b-88f0-0405c27b5d90")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR033"
 			(at 334.01 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -11604,7 +11604,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR017")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -11622,7 +11622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "807fb29d-7445-4b11-ab07-ff0395b2d5f7")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR016"
 			(at 213.36 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11682,7 +11682,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR034")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -11700,7 +11700,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "810d3493-aa55-45c6-b4a4-4a4b29d213ec")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR05"
 			(at 68.58 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11760,7 +11760,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR020")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -11778,7 +11778,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84c78b59-f051-4005-a7fe-866d075f8b9d")
-		(property "Reference" "J4"
+		(property "Reference" "J5"
 			(at 370.84 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11885,7 +11885,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J4")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -11902,7 +11902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87d11d1c-d027-4e9d-98f3-d4b2b35deb4c")
-		(property "Reference" "U6"
+		(property "Reference" "U7"
 			(at 356.87 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11981,7 +11981,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "U6")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -11999,7 +11999,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ffa6cdf-034d-4b3b-ba50-e20b06eca69a")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR039"
 			(at 375.92 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -12059,7 +12059,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR019")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -12077,7 +12077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "998b916d-a759-4006-8dd8-b1632cdc9b8e")
-		(property "Reference" "D2"
+		(property "Reference" "D1"
 			(at 83.82 39.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12141,7 +12141,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -12159,7 +12159,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a08c6c0-b941-4a2c-9175-0abe4d2fac37")
-		(property "Reference" "C13"
+		(property "Reference" "C5"
 			(at 220.98 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12223,7 +12223,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C13")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -12318,7 +12318,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cb5e502-9dbe-4889-8a0c-db05f4d3010f")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR013"
 			(at 163.83 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12378,7 +12378,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR022")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -12397,7 +12397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1a091c5-461f-4ec2-9ad1-b6e489615ae3")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR025"
 			(at 270.51 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12457,7 +12457,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR09")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -12475,7 +12475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2e56828-14c5-4719-8204-e0fb71d7fcd3")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR021"
 			(at 248.92 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -12535,7 +12535,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR023")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -12553,7 +12553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a36ea50d-ea43-45a1-bd97-912726781cd6")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR022"
 			(at 252.73 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -12613,7 +12613,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR025")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -12631,7 +12631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a5acbbe4-019c-4161-bce9-e55b5231b80b")
-		(property "Reference" "R10"
+		(property "Reference" "R11"
 			(at 204.47 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12695,7 +12695,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R10")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -12712,7 +12712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aae8e48c-0c37-48d5-b65c-0a9b47d853d3")
-		(property "Reference" "R9"
+		(property "Reference" "R7"
 			(at 160.274 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12776,7 +12776,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R9")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -12917,7 +12917,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "af65594a-4104-4fe0-a88f-c3b9efcb5251")
-		(property "Reference" "D1"
+		(property "Reference" "D2"
 			(at 86.36 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12981,7 +12981,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -12999,7 +12999,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b050d03a-9b87-46ba-8df9-7b84729f5723")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR019"
 			(at 245.11 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -13059,7 +13059,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR037")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -13077,7 +13077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b169b733-6e58-431a-9490-31ff0afa5fac")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR09"
 			(at 147.32 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13137,7 +13137,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR035")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -13156,7 +13156,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5c76ada-2e5c-4fa2-a96a-cd5746e5641f")
-		(property "Reference" "R19"
+		(property "Reference" "R10"
 			(at 177.8 151.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13229,7 +13229,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R19")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -13247,7 +13247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be200a11-dd45-401b-a3ed-c749fd1c2556")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 43.18 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13354,7 +13354,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -13459,7 +13459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bea430cf-4d0e-486b-b6c1-bf63ca748848")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR010"
 			(at 147.32 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13519,7 +13519,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR031")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -13537,7 +13537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "beae45ba-0cca-40e9-a3ce-62645b94066b")
-		(property "Reference" "C2"
+		(property "Reference" "C8"
 			(at 321.31 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13601,7 +13601,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C2")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -13619,7 +13619,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf2f2d0d-7b64-4b27-aa3f-d8b74df329c6")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR024"
 			(at 261.62 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -13679,7 +13679,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR07")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -13697,7 +13697,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c23880be-9f52-4785-b0c5-e54441fbaad9")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR06"
 			(at 74.93 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13757,7 +13757,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR04")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -13775,7 +13775,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2530d83-219d-46ec-a903-c2228f65db0a")
-		(property "Reference" "D9"
+		(property "Reference" "D4"
 			(at 157.48 41.5924 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13861,7 +13861,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "D9")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -13879,7 +13879,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8c811d6-fd6e-48e6-96ec-533130b442a0")
-		(property "Reference" "C6"
+		(property "Reference" "C10"
 			(at 337.82 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13943,7 +13943,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C6")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -13960,7 +13960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c98f36ed-c8ba-4425-8aa2-c23032e0711c")
-		(property "Reference" "U5"
+		(property "Reference" "U6"
 			(at 332.74 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14039,7 +14039,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "U5")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -14057,7 +14057,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d00a7830-100d-4257-9885-b2f11bb9e836")
-		(property "Reference" "C3"
+		(property "Reference" "C2"
 			(at 151.13 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14121,7 +14121,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C3")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -14139,7 +14139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d17b3556-bbda-45d0-8ab0-70218899edc7")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR030"
 			(at 327.66 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14199,7 +14199,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR029")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -14217,7 +14217,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2a8e6e8-36f8-4eb7-90e7-aae2254362ad")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR04"
 			(at 67.31 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -14277,7 +14277,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR02")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -14295,7 +14295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d57d2282-395a-433a-945b-57d613d17128")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR015"
 			(at 186.69 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14355,7 +14355,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR021")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -14373,7 +14373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd206d0d-0907-40ce-9b18-d59a5611d720")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR035"
 			(at 339.09 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14433,7 +14433,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR012")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -14531,7 +14531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e45856b3-acd2-4ca3-955e-8a33239d68a8")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 370.84 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14638,7 +14638,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -14656,7 +14656,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e46a3857-e1d3-47c5-b326-dffbf8160ead")
-		(property "Reference" "C12"
+		(property "Reference" "C6"
 			(at 234.95 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14720,7 +14720,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C12")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -14819,7 +14819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e77cc475-6e1e-4de2-984a-8e01edae9e1c")
-		(property "Reference" "J8"
+		(property "Reference" "J7"
 			(at 382.27 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14903,7 +14903,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J8")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -14921,7 +14921,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ebca7a15-b2fd-4ab7-9e1c-0747debedfc6")
-		(property "Reference" "J7"
+		(property "Reference" "J3"
 			(at 190.5 193.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14991,7 +14991,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J7")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -15008,7 +15008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ebcf8a9e-a761-4461-a65b-bc8838c47a70")
-		(property "Reference" "R6"
+		(property "Reference" "R17"
 			(at 353.06 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15070,7 +15070,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R6")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -15087,7 +15087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed5f6061-58dc-4471-8aa6-f55908a7b1a1")
-		(property "Reference" "R3"
+		(property "Reference" "R14"
 			(at 353.06 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15149,7 +15149,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "R3")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -15167,7 +15167,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed680135-ead6-4f77-a487-8ad3ab2c164b")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR020"
 			(at 247.65 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -15227,7 +15227,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR06")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -15245,7 +15245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f03951bb-50d2-4d1a-8f2a-9538487fa344")
-		(property "Reference" "U1"
+		(property "Reference" "U4"
 			(at 249.7933 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15379,7 +15379,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "U1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -15397,7 +15397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1461907-a215-4f80-ad1a-877b800a323e")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR027"
 			(at 309.88 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15457,7 +15457,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR028")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -15475,7 +15475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3a1ef3e-6d51-4634-ad17-237aa8a8434e")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR011"
 			(at 147.32 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -15535,7 +15535,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR032")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -15553,7 +15553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6c43eb3-8edf-4093-95ef-4a2d7a8d5bb7")
-		(property "Reference" "C4"
+		(property "Reference" "C3"
 			(at 151.13 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15617,7 +15617,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C4")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -15635,7 +15635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f878480b-6d0e-4b70-9e19-c21c798c02d2")
-		(property "Reference" "C11"
+		(property "Reference" "C1"
 			(at 101.6 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15699,7 +15699,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "C11")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -15717,7 +15717,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f99b4e4d-bfcf-4a07-b61c-142e9dc709de")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR037"
 			(at 370.84 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -15777,7 +15777,7 @@
 		(instances
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "#PWR013")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
