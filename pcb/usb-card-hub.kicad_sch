@@ -3945,346 +3945,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "USB_A_1"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J4"
-				(at -6.35 1.2701 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Value" "USB_A"
-				(at -6.35 -1.2699 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" "EasyEDA:USB-A-TH_AF-WJDG"
-				(at 3.81 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 3.81 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "USB Type A connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector USB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "USB*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USB_A_1_0_1"
-				(rectangle
-					(start -5.08 -7.62)
-					(end 5.08 7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -3.81 2.159)
-					(radius 0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.175 2.159) (xy -2.54 2.159) (xy -1.27 3.429) (xy -0.635 3.429)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 2.159) (xy -1.905 2.159) (xy -1.27 0.889) (xy 0 0.889)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.524 4.826)
-					(end -4.318 5.334)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -1.27 4.572)
-					(end -4.572 5.842)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -0.635 3.429)
-					(radius 0.381)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start -0.127 -7.62)
-					(end 0.127 -6.858)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.254 1.27)
-					(end -0.508 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 2.794) (xy 0.635 1.524) (xy 1.905 2.159) (xy 0.635 2.794)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 5.08 4.953)
-					(end 4.318 5.207)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 5.08 -0.127)
-					(end 4.318 0.127)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 5.08 -2.667)
-					(end 4.318 -2.413)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USB_A_1_1_1"
-				(polyline
-					(pts
-						(xy -1.905 2.159) (xy 0.635 2.159)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at 7.62 5.08 180)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -2.54 -10.16 90)
-					(length 2.54)
-					(name "SHLD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "USB_A_2"
 			(pin_names
 				(offset 1.016)
@@ -5389,6 +5049,24 @@
 		(uuid "1c306898-6e5a-4c51-bf4c-b55ac3af2181")
 	)
 	(junction
+		(at 372.11 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d74e233-1e82-4eff-a467-01201d3d97d2")
+	)
+	(junction
+		(at 387.35 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ef95f96-cc8b-49d9-ac5e-3e2946ffb034")
+	)
+	(junction
+		(at 57.15 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "215973ad-2db7-410c-8745-6d7759a400b3")
+	)
+	(junction
 		(at 83.82 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5399,12 +5077,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3478d5b7-48de-4b09-b7e1-f6ecd8741f0d")
-	)
-	(junction
-		(at 41.91 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "356148c0-b328-4395-aacc-6795472c9695")
 	)
 	(junction
 		(at 387.35 177.8)
@@ -5461,16 +5133,16 @@
 		(uuid "5c81aa88-714c-4371-92b9-d84d6977fa06")
 	)
 	(junction
+		(at 387.35 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f618924-2609-4c8d-939d-148e5306a9da")
+	)
+	(junction
 		(at 363.22 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "61069633-b29f-467a-8e74-6552d646d313")
-	)
-	(junction
-		(at 387.35 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "618e5ace-962b-4191-9281-9929816117f3")
 	)
 	(junction
 		(at 345.44 133.35)
@@ -5483,6 +5155,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "676b9dc6-2adc-4e31-b674-09a827763d31")
+	)
+	(junction
+		(at 372.11 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c403d1a-db2a-4788-b184-31743797849c")
 	)
 	(junction
 		(at 115.57 185.42)
@@ -5509,6 +5187,12 @@
 		(uuid "7c260b6b-e233-4e02-878e-cc9bfda0715d")
 	)
 	(junction
+		(at 57.15 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c2d403f-69bb-49e1-9357-a49ca14a328a")
+	)
+	(junction
 		(at 115.57 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5533,10 +5217,10 @@
 		(uuid "8fda0e15-b02e-4e50-93b8-910022ab3004")
 	)
 	(junction
-		(at 372.11 99.06)
+		(at 372.11 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "95de11dc-2e07-485d-8988-3e7a4e5ac437")
+		(uuid "92e3cb78-2327-4f5e-ba72-b2cb759890ba")
 	)
 	(junction
 		(at 134.62 60.96)
@@ -5569,12 +5253,6 @@
 		(uuid "aae7f67a-2b3a-45ba-beb5-5cc4ca46f8dc")
 	)
 	(junction
-		(at 372.11 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad210264-ae73-4fd2-9afd-9ac4ceeec275")
-	)
-	(junction
 		(at 387.35 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5587,28 +5265,16 @@
 		(uuid "bab46613-ecb6-46e0-900b-8351876c8077")
 	)
 	(junction
-		(at 387.35 119.38)
+		(at 41.91 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bac350d0-55f4-4b0f-8127-e4cbb5438cb3")
-	)
-	(junction
-		(at 57.15 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c4544cc6-2653-490c-b919-94968dcbb55f")
+		(uuid "d14bef85-b8c3-4582-9cfc-afb70cfeb188")
 	)
 	(junction
 		(at 372.11 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c93d06bc-1178-4b5e-b8ae-bc9ff1f63f52")
-	)
-	(junction
-		(at 57.15 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc42e081-dae9-4931-969f-2ca12df5c703")
+		(uuid "dc7691c0-847c-4c64-a9ae-80894d678698")
 	)
 	(junction
 		(at 97.79 36.83)
@@ -5639,12 +5305,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f61d9e09-f666-4c8f-8f3d-bf205f898616")
-	)
-	(junction
-		(at 372.11 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f7cec5f1-ef32-4a89-970c-b527841db361")
 	)
 	(junction
 		(at 123.19 162.56)
@@ -8461,6 +8121,131 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(at 387.35 96.52 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13f4ce88-b86b-4d7d-b266-0bb35a683775")
+		(property "Reference" "J12"
+			(at 387.35 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+			(at 387.35 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:USB-C-SMD_SHOU_TYPE-C-16P-CB1.6"
+			(at 383.54 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 383.54 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 387.35 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B5"
+			(uuid "72a90c66-717a-4e38-b3f2-68155fb3f6c9")
+		)
+		(pin "B6"
+			(uuid "cf2ec87a-57da-437b-9efb-83a45a9e775a")
+		)
+		(pin "B7"
+			(uuid "593138d6-3e05-46b1-87b6-f726de2b91bd")
+		)
+		(pin "SH"
+			(uuid "e74279c4-8d28-4226-9609-f36a1eeeaad6")
+		)
+		(pin "B8"
+			(uuid "0ad19e94-8072-462b-9e16-1e83028a0f94")
+		)
+		(pin "B9"
+			(uuid "2aa33f27-df02-4704-bcde-d62ea6180717")
+		)
+		(pin "B12"
+			(uuid "53a67cb7-3f8a-4ca2-bacc-53ed5546df9b")
+		)
+		(pin "B4"
+			(uuid "f9fd00da-e949-4ce5-a08b-918e52737e6b")
+		)
+		(pin "B1"
+			(uuid "120bdb58-580e-46f6-9308-914ccca159c0")
+		)
+		(pin "A9"
+			(uuid "f03f0858-11e3-4917-90ac-266a8c110fdb")
+		)
+		(pin "A12"
+			(uuid "d0b528a8-ebaa-471d-95ff-7f7a3bd7c5dc")
+		)
+		(pin "A8"
+			(uuid "d51045f3-4b01-49e1-8aab-fa41df0dd2e7")
+		)
+		(pin "A4"
+			(uuid "0ff56c39-393d-4f6d-9194-3f0972ec93b9")
+		)
+		(pin "A1"
+			(uuid "de75bc6e-dc25-4393-9e04-8eb253f17fa8")
+		)
+		(pin "A6"
+			(uuid "acca59ee-cdaf-45d9-b3a7-8ad3ef0b5cd3")
+		)
+		(pin "A5"
+			(uuid "c981e19a-0a8f-4123-888d-527ba6597a0b")
+		)
+		(pin "A7"
+			(uuid "fe184f8e-a3b5-429f-b940-d7fe55affda9")
+		)
+		(instances
+			(project "usb-card-hub"
+				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 326.39 24.13 0)
 		(unit 1)
@@ -8905,131 +8690,6 @@
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
 					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 41.91 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "26421eef-d793-4311-aad1-c1b200b5ffe6")
-		(property "Reference" "J1"
-			(at 41.91 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 41.91 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
-			(at 45.72 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 45.72 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 41.91 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "B5"
-			(uuid "e4a317bb-862a-4f33-9da1-3464bf8fc319")
-		)
-		(pin "B6"
-			(uuid "a67ae784-6ce7-4648-aa9b-6c345888148b")
-		)
-		(pin "B7"
-			(uuid "390976e3-a4cb-446f-8e94-0b440314365e")
-		)
-		(pin "SH"
-			(uuid "23282e15-7010-41ee-a5b6-5bcd7a232a98")
-		)
-		(pin "B8"
-			(uuid "4ed42068-05e5-4411-a581-e82ec2658d2e")
-		)
-		(pin "B9"
-			(uuid "d936b102-35d3-456b-8d61-425a0fa24e6f")
-		)
-		(pin "B12"
-			(uuid "2d755d8b-f720-44b5-8a3b-70b55489292c")
-		)
-		(pin "B4"
-			(uuid "b5ad1554-dee1-4324-a4cc-a696ca87e12a")
-		)
-		(pin "B1"
-			(uuid "fe7c62e1-27e7-43b4-8ae6-fa418fdcfba5")
-		)
-		(pin "A9"
-			(uuid "88fb5c6c-bb40-4206-9ba6-86cb36bb7791")
-		)
-		(pin "A12"
-			(uuid "f18a72c1-9640-4133-a5fe-88e436575cd7")
-		)
-		(pin "A8"
-			(uuid "342ad751-6f87-48bd-bad1-d197e190ca7a")
-		)
-		(pin "A4"
-			(uuid "e2bf0b27-5e19-45f9-81ff-58e1bb8f8053")
-		)
-		(pin "A1"
-			(uuid "1fc72ff9-c573-49b4-b3b0-84c875660136")
-		)
-		(pin "A6"
-			(uuid "6c2bbadc-b835-4c93-a06d-981c9c6e2a21")
-		)
-		(pin "A5"
-			(uuid "f56bdcf9-cdc4-4b89-9320-7a7ca7c86d25")
-		)
-		(pin "A7"
-			(uuid "97975f62-b98d-422a-b945-12eea4601058")
-		)
-		(instances
-			(project "usb-card-hub"
-				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -9829,131 +9489,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 387.35 39.37 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3610f148-044f-4985-a8f6-6fbacf56ffb7")
-		(property "Reference" "J2"
-			(at 387.35 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 387.35 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
-			(at 383.54 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 383.54 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 387.35 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "B5"
-			(uuid "a8d8351c-5fcc-42e4-9987-2f3902507670")
-		)
-		(pin "B6"
-			(uuid "5fcee599-52c1-49cf-8714-a385bd403152")
-		)
-		(pin "B7"
-			(uuid "4d759fa7-59f6-4f92-a804-7d2cbcb5d408")
-		)
-		(pin "SH"
-			(uuid "9855d765-af18-4437-be44-9ccc9acba37a")
-		)
-		(pin "B8"
-			(uuid "2b6bcde5-5067-427d-850c-2c94e5212df9")
-		)
-		(pin "B9"
-			(uuid "96cc45ab-f5a0-4ca1-a04f-3c3a6599c379")
-		)
-		(pin "B12"
-			(uuid "69667763-3e99-4cad-989d-d504f8443929")
-		)
-		(pin "B4"
-			(uuid "5e39efaa-dda0-4ab5-b0c7-55f50177cfdb")
-		)
-		(pin "B1"
-			(uuid "88b40942-714b-4544-bc26-3b549c4b6b9d")
-		)
-		(pin "A9"
-			(uuid "860b7567-87f3-4ad5-bc5f-80975dd6106c")
-		)
-		(pin "A12"
-			(uuid "592feb89-a2e7-488a-877f-67ce6ddc6c32")
-		)
-		(pin "A8"
-			(uuid "61f66343-ad5e-40db-9137-bdbcc8ad1cb9")
-		)
-		(pin "A4"
-			(uuid "82388891-b3a5-42ab-aca0-341f2856ef42")
-		)
-		(pin "A1"
-			(uuid "e98dfb28-4a38-4527-b095-fdcba91916f2")
-		)
-		(pin "A6"
-			(uuid "d0070ebb-8dd5-414a-9769-5bdb25efa57f")
-		)
-		(pin "A5"
-			(uuid "472b8e67-93e7-4712-ba8a-b8646ecb0509")
-		)
-		(pin "A7"
-			(uuid "530023c4-035a-4170-850a-caaf1acd0750")
-		)
-		(instances
-			(project "usb-card-hub"
-				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 60.96 44.45 270)
 		(unit 1)
@@ -10111,6 +9646,110 @@
 		)
 	)
 	(symbol
+		(lib_name "USB_A_2")
+		(lib_id "Connector:USB_A")
+		(at 387.35 138.43 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "377da882-cbff-4f06-97e6-bcdcee77a2e2")
+		(property "Reference" "J9"
+			(at 393.7 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "USB_A"
+			(at 393.7 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "EasyEDA:USB-A-SMD_U-A-24DS-W-2"
+			(at 383.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB Type A connector"
+			(at 387.35 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C530628"
+			(at 387.35 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "4089ed23-2254-420d-a813-bd8146e0b429")
+		)
+		(pin "2"
+			(uuid "ec7ee5b1-9143-49ab-8f01-cf5fa7bee361")
+		)
+		(pin "3"
+			(uuid "9c90e5c4-2f3a-40dd-a478-8d0bd2ca4807")
+		)
+		(pin "4"
+			(uuid "07080cc5-8c78-4e60-a184-a87222fafb65")
+		)
+		(pin "1"
+			(uuid "a872ae57-1280-4f13-8c74-819a45d135ed")
+		)
+		(instances
+			(project "usb-card-hub"
+				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 387.35 62.23 0)
 		(unit 1)
@@ -10262,6 +9901,131 @@
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(at 41.91 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d99e1c3-7649-4457-b0fc-81d352fdc0bf")
+		(property "Reference" "J10"
+			(at 41.91 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+			(at 41.91 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:USB-C-SMD_SHOU_TYPE-C-16P-CB1.6"
+			(at 45.72 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 45.72 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 41.91 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B5"
+			(uuid "28d19d61-13a1-4c2b-bd1d-a71aea147f84")
+		)
+		(pin "B6"
+			(uuid "4614458b-9de2-45e8-a3fb-bde3edbeb7ec")
+		)
+		(pin "B7"
+			(uuid "e80008d9-4628-4f82-b24d-c49e5a225514")
+		)
+		(pin "SH"
+			(uuid "1cd55adf-e775-4dd2-b965-0b22068810d4")
+		)
+		(pin "B8"
+			(uuid "11201ec8-87c9-4205-a1e0-66c2310c5939")
+		)
+		(pin "B9"
+			(uuid "4fb9fa64-c332-4a42-82c5-c485c62561e7")
+		)
+		(pin "B12"
+			(uuid "ff361aad-4de9-4825-a5df-ff3b3fe6b62e")
+		)
+		(pin "B4"
+			(uuid "ea422fc6-ba42-4955-8b3b-548c32eec557")
+		)
+		(pin "B1"
+			(uuid "4f6157ad-2606-44f9-bee6-751bac4ab515")
+		)
+		(pin "A9"
+			(uuid "0bed10b5-4598-4ea1-871a-ad5a08116971")
+		)
+		(pin "A12"
+			(uuid "34e6c0e5-ee57-411f-825b-399ddfac7e86")
+		)
+		(pin "A8"
+			(uuid "676cea2b-80df-4dfb-91cb-37bda9b45b76")
+		)
+		(pin "A4"
+			(uuid "cfd54a25-8193-4cdc-b4c2-8c8d110b3918")
+		)
+		(pin "A1"
+			(uuid "fcb88808-279c-4072-af02-83482b642f28")
+		)
+		(pin "A6"
+			(uuid "b31b3d9f-22a4-435b-a3ab-57c0ee72c146")
+		)
+		(pin "A5"
+			(uuid "8c7d9a39-a703-4a7d-a2b5-16cfe2c314b6")
+		)
+		(pin "A7"
+			(uuid "e3b17e36-7885-4b81-a390-762e36ff84e2")
+		)
+		(instances
+			(project "usb-card-hub"
+				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -10983,6 +10747,131 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(at 387.35 39.37 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58f9fe16-e502-4e7b-a9ec-50a130f535cd")
+		(property "Reference" "J11"
+			(at 387.35 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+			(at 387.35 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA:USB-C-SMD_SHOU_TYPE-C-16P-CB1.6"
+			(at 383.54 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 383.54 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 387.35 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B5"
+			(uuid "9d16a608-0701-4275-88fd-5716b24fc2b0")
+		)
+		(pin "B6"
+			(uuid "16fbe98b-f792-468a-beac-b5a5d4dfddc0")
+		)
+		(pin "B7"
+			(uuid "bee93863-f367-45fc-9c24-9470120622a6")
+		)
+		(pin "SH"
+			(uuid "416c7d91-84c9-4813-acb7-08d3d0ac8d18")
+		)
+		(pin "B8"
+			(uuid "479678b1-c9f7-4630-abfa-e1e7f8178ddd")
+		)
+		(pin "B9"
+			(uuid "f3581a7c-0365-4618-9ba6-a81d8e6e4745")
+		)
+		(pin "B12"
+			(uuid "8e82a3ad-c45d-4774-9b6e-867ee9a4cd51")
+		)
+		(pin "B4"
+			(uuid "897ce65d-a9c9-433a-a87d-468f62e8dc77")
+		)
+		(pin "B1"
+			(uuid "7e17025e-3787-420a-b717-67a7c931953b")
+		)
+		(pin "A9"
+			(uuid "4eb9f1ad-0ae3-4963-975b-53d2adf2aecc")
+		)
+		(pin "A12"
+			(uuid "afeb39f7-2bf1-4e2b-ac3f-4c578fc2482b")
+		)
+		(pin "A8"
+			(uuid "59c7da53-3d9f-4ea2-bf6d-da6658a66da7")
+		)
+		(pin "A4"
+			(uuid "4348d193-5893-49c1-a882-95f3f216f0bc")
+		)
+		(pin "A1"
+			(uuid "f3e9fdae-b3f5-4e9f-995d-f15b17fd60a9")
+		)
+		(pin "A6"
+			(uuid "db25212d-b3b6-4f59-bbbf-f6edbd67338e")
+		)
+		(pin "A5"
+			(uuid "a57008d3-5b44-4ec9-897f-b26a7188ccfe")
+		)
+		(pin "A7"
+			(uuid "4c554d88-3562-4803-b6a6-1e7f6d572ef8")
+		)
+		(instances
+			(project "usb-card-hub"
+				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 111.76 232.41 0)
 		(unit 1)
@@ -11328,99 +11217,6 @@
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
 					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "USB_A_1")
-		(lib_id "Connector:USB_A")
-		(at 387.35 138.43 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "73229982-b74f-4f39-986b-90f4839e9a02")
-		(property "Reference" "J4"
-			(at 393.7 137.1599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "USB_A"
-			(at 393.7 139.6999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "EasyEDA:USB-A-TH_AF-WJDG"
-			(at 383.54 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 383.54 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB Type A connector"
-			(at 387.35 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "a1cae631-58fb-4ef8-a7d7-e30fbb1fc386")
-		)
-		(pin "2"
-			(uuid "49723742-371a-455c-b4da-5d14cc4431ea")
-		)
-		(pin "3"
-			(uuid "8095aad3-7c6e-4559-adfe-9b37ea655d70")
-		)
-		(pin "4"
-			(uuid "01d1a6aa-9ad7-48d0-9b4b-f22d73c7c86b")
-		)
-		(pin "1"
-			(uuid "8e14ecf0-6073-476c-82b7-d2f38760e901")
-		)
-		(instances
-			(project "usb-card-hub"
-				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -12772,7 +12568,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
+		(property "Footprint" "EasyEDA:USB-C-SMD_SHOU_TYPE-C-16P-CB1.6"
 			(at 46.99 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14755,7 +14551,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "EasyEDA:USB-A-TH_AF-WJDG"
+		(property "Footprint" "EasyEDA:USB-A-SMD_U-A-24DS-W-2"
 			(at 383.54 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -14778,6 +14574,17 @@
 			)
 		)
 		(property "Description" "USB Type A connector"
+			(at 387.35 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C530628"
 			(at 387.35 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -15439,131 +15246,6 @@
 			(project "usb-card-hub"
 				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
 					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 387.35 96.52 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f4015a24-84c7-4752-9ebb-0a6cf6fd9a9e")
-		(property "Reference" "J3"
-			(at 387.35 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_C_Receptacle_USB2.0_16P"
-			(at 387.35 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV"
-			(at 383.54 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 383.54 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 387.35 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "B5"
-			(uuid "0962fb83-b3dd-435f-a55d-40f8ed251807")
-		)
-		(pin "B6"
-			(uuid "ce3b1656-8a98-4f79-952f-b1a6b84668af")
-		)
-		(pin "B7"
-			(uuid "341d881f-6d38-4f1c-87eb-a108e76cb3cf")
-		)
-		(pin "SH"
-			(uuid "1666e51f-cddc-4f9c-8878-338b89cadb92")
-		)
-		(pin "B8"
-			(uuid "46600709-809a-4d64-8db2-134dbb7e7b1c")
-		)
-		(pin "B9"
-			(uuid "3cc077e4-3b5e-447c-bdcf-e1cfd3d96e67")
-		)
-		(pin "B12"
-			(uuid "4613ae58-425a-46f1-8fa2-80253c8b36b7")
-		)
-		(pin "B4"
-			(uuid "930b3777-2eb6-432e-b3eb-1ffd920a79a3")
-		)
-		(pin "B1"
-			(uuid "3af62441-86a4-42d4-9031-6e08f5df5b1f")
-		)
-		(pin "A9"
-			(uuid "24a6c2bf-3a59-4305-83dd-36732a4ac9e6")
-		)
-		(pin "A12"
-			(uuid "305bc6f3-ac9d-46f9-9aa4-24e069f65a87")
-		)
-		(pin "A8"
-			(uuid "cb7bdb6b-e8e1-45cf-8697-a128462f32b2")
-		)
-		(pin "A4"
-			(uuid "58958031-ad7a-4bfc-9aeb-a6b5b2ae0d87")
-		)
-		(pin "A1"
-			(uuid "98336d08-00ff-403b-a22f-be5e4a6b4a88")
-		)
-		(pin "A6"
-			(uuid "256c7685-50f3-4050-b8d8-c83afcaee379")
-		)
-		(pin "A5"
-			(uuid "c3f46056-c6ca-4193-9b7e-44b17acfc607")
-		)
-		(pin "A7"
-			(uuid "d45d4ca0-85b5-47a2-96b9-9a57af931c92")
-		)
-		(instances
-			(project "usb-card-hub"
-				(path "/9cf739ca-903c-4f36-b992-abbe74a755d9"
-					(reference "J3")
 					(unit 1)
 				)
 			)
